@@ -1,0 +1,481 @@
+{
+ "actions": [],
+ "allow_import": 0,
+ "creation": "2026-11-13 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "features_section",
+  "enable_cod",
+  "enable_bank_transfer",
+  "allow_guest_checkout",
+  "column_break_features",
+  "enable_stock_reservation",
+  "enable_order_expiry",
+  "high_value_threshold_lyd",
+  "payment_section",
+  "bank_transfer_beneficiary_name",
+  "bank_transfer_bank_name",
+  "column_break_bank",
+  "bank_transfer_account_number",
+  "bank_transfer_iban",
+  "bank_transfer_swift",
+  "bank_transfer_deadline_hours",
+  "otp_section",
+  "require_otp_for_cod",
+  "otp_length",
+  "column_break_otp",
+  "otp_validity_minutes",
+  "otp_max_attempts",
+  "warehouse_section",
+  "main_warehouse",
+  "quarantine_warehouse",
+  "column_break_wh",
+  "damaged_warehouse",
+  "in_transit_warehouse",
+  "returns_section",
+  "return_window_days",
+  "warranty_terms",
+  "refused_delivery_policy",
+  "delivery_damage_policy",
+  "courier_section",
+  "courier_provider",
+  "courier_api_base_url",
+  "courier_api_key",
+  "column_break_courier",
+  "courier_webhook_secret",
+  "courier_timeout_seconds",
+  "courier_max_retries",
+  "courier_supports_service_areas",
+  "courier_supports_cod_statement",
+  "courier_supports_fee_calc",
+  "operations_section",
+  "support_email",
+  "support_phone",
+  "column_break_ops",
+  "ops_alert_roles",
+  "accounts_section",
+  "courier_receivable_account",
+  "bank_transfer_clearing_account",
+  "cod_settlement_bank_account",
+  "delivery_charge_account",
+  "column_break_accounts",
+  "courier_fees_account",
+  "payment_fees_account",
+  "returns_account",
+  "fx_variance_account",
+  "naming_section",
+  "enable_custom_naming",
+  "naming_rules",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "features_section",
+   "fieldtype": "Section Break",
+   "label": "Storefront Features"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_cod",
+   "fieldtype": "Check",
+   "label": "Enable Cash on Delivery"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_bank_transfer",
+   "fieldtype": "Check",
+   "label": "Enable Bank Transfer"
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_guest_checkout",
+   "fieldtype": "Check",
+   "label": "Allow Guest Checkout"
+  },
+  {
+   "fieldname": "column_break_features",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_stock_reservation",
+   "fieldtype": "Check",
+   "label": "Create Stock Reservations on Order"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_order_expiry",
+   "fieldtype": "Check",
+   "label": "Auto-Expire Unpaid Bank Transfers"
+  },
+  {
+   "default": "0",
+   "description": "Orders at or above this amount require phone OTP confirmation. 0 disables the check.",
+   "fieldname": "high_value_threshold_lyd",
+   "fieldtype": "Currency",
+   "label": "High-Value Order Threshold (LYD)",
+   "options": "LYD"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Transfer Beneficiary"
+  },
+  {
+   "fieldname": "bank_transfer_beneficiary_name",
+   "fieldtype": "Data",
+   "label": "Beneficiary Name"
+  },
+  {
+   "fieldname": "bank_transfer_bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "column_break_bank",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_transfer_account_number",
+   "fieldtype": "Data",
+   "label": "Account Number"
+  },
+  {
+   "fieldname": "bank_transfer_iban",
+   "fieldtype": "Data",
+   "label": "IBAN"
+  },
+  {
+   "fieldname": "bank_transfer_swift",
+   "fieldtype": "Data",
+   "label": "SWIFT"
+  },
+  {
+   "default": "72",
+   "fieldname": "bank_transfer_deadline_hours",
+   "fieldtype": "Int",
+   "label": "Payment Deadline (hours)"
+  },
+  {
+   "fieldname": "otp_section",
+   "fieldtype": "Section Break",
+   "label": "Phone OTP"
+  },
+  {
+   "default": "0",
+   "fieldname": "require_otp_for_cod",
+   "fieldtype": "Check",
+   "label": "Require OTP for Every COD Order"
+  },
+  {
+   "default": "6",
+   "fieldname": "otp_length",
+   "fieldtype": "Int",
+   "label": "OTP Length"
+  },
+  {
+   "fieldname": "column_break_otp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "fieldname": "otp_validity_minutes",
+   "fieldtype": "Int",
+   "label": "OTP Validity (minutes)"
+  },
+  {
+   "default": "5",
+   "fieldname": "otp_max_attempts",
+   "fieldtype": "Int",
+   "label": "Max OTP Attempts"
+  },
+  {
+   "fieldname": "warehouse_section",
+   "fieldtype": "Section Break",
+   "label": "Warehouses"
+  },
+  {
+   "fieldname": "main_warehouse",
+   "fieldtype": "Link",
+   "label": "Main Sellable Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "quarantine_warehouse",
+   "fieldtype": "Link",
+   "label": "Quarantine / Inspection Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "column_break_wh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "damaged_warehouse",
+   "fieldtype": "Link",
+   "label": "Damaged / Write-off Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "in_transit_warehouse",
+   "fieldtype": "Link",
+   "label": "In-Transit Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "returns_section",
+   "fieldtype": "Section Break",
+   "label": "Returns & Warranty Policy"
+  },
+  {
+   "default": "7",
+   "fieldname": "return_window_days",
+   "fieldtype": "Int",
+   "label": "Cooling-off Return Window (days)"
+  },
+  {
+   "fieldname": "warranty_terms",
+   "fieldtype": "Text",
+   "label": "Warranty Terms"
+  },
+  {
+   "fieldname": "refused_delivery_policy",
+   "fieldtype": "Text",
+   "label": "Refused Delivery Policy"
+  },
+  {
+   "fieldname": "delivery_damage_policy",
+   "fieldtype": "Text",
+   "label": "Delivery Damage Policy"
+  },
+  {
+   "fieldname": "courier_section",
+   "fieldtype": "Section Break",
+   "label": "Courier Integration"
+  },
+  {
+   "default": "Manual",
+   "fieldname": "courier_provider",
+   "fieldtype": "Select",
+   "label": "Courier Provider",
+   "options": "Manual"
+  },
+  {
+   "fieldname": "courier_api_base_url",
+   "fieldtype": "Data",
+   "label": "Courier API Base URL"
+  },
+  {
+   "fieldname": "courier_api_key",
+   "fieldtype": "Password",
+   "label": "Courier API Key"
+  },
+  {
+   "fieldname": "column_break_courier",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "courier_webhook_secret",
+   "fieldtype": "Password",
+   "label": "Courier Webhook Secret"
+  },
+  {
+   "default": "15",
+   "fieldname": "courier_timeout_seconds",
+   "fieldtype": "Int",
+   "label": "Courier Timeout (seconds)"
+  },
+  {
+   "default": "5",
+   "fieldname": "courier_max_retries",
+   "fieldtype": "Int",
+   "label": "Courier Max Retries"
+  },
+  {
+   "default": "0",
+   "fieldname": "courier_supports_service_areas",
+   "fieldtype": "Check",
+   "label": "Courier Supports Service Areas"
+  },
+  {
+   "default": "0",
+   "fieldname": "courier_supports_cod_statement",
+   "fieldtype": "Check",
+   "label": "Courier Supports COD Statements"
+  },
+  {
+   "default": "0",
+   "fieldname": "courier_supports_fee_calc",
+   "fieldtype": "Check",
+   "label": "Courier Supports Fee Calculation"
+  },
+  {
+   "fieldname": "operations_section",
+   "fieldtype": "Section Break",
+   "label": "Operations"
+  },
+  {
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "support_phone",
+   "fieldtype": "Data",
+   "label": "Support Phone"
+  },
+  {
+   "fieldname": "column_break_ops",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pricing Approver, Finance Manager",
+   "description": "Comma separated roles that receive operational alerts.",
+   "fieldname": "ops_alert_roles",
+   "fieldtype": "Data",
+   "label": "Alert Roles"
+  },
+  {
+   "fieldname": "accounts_section",
+   "fieldtype": "Section Break",
+   "label": "Accounts",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "courier_receivable_account",
+   "fieldtype": "Link",
+   "label": "Courier Receivable - COD",
+   "options": "Account"
+  },
+  {
+   "fieldname": "bank_transfer_clearing_account",
+   "fieldtype": "Link",
+   "label": "Bank Transfer Clearing",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cod_settlement_bank_account",
+   "fieldtype": "Link",
+   "label": "COD Settlement Bank Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "delivery_charge_account",
+   "fieldtype": "Link",
+   "label": "Delivery Charges Income",
+   "options": "Account"
+  },
+  {
+   "fieldname": "column_break_accounts",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "courier_fees_account",
+   "fieldtype": "Link",
+   "label": "Courier Fees Expense",
+   "options": "Account"
+  },
+  {
+   "fieldname": "payment_fees_account",
+   "fieldtype": "Link",
+   "label": "Payment / Bank Fees Expense",
+   "options": "Account"
+  },
+  {
+   "fieldname": "returns_account",
+   "fieldtype": "Link",
+   "label": "Returns & Refunds",
+   "options": "Account"
+  },
+  {
+   "fieldname": "fx_variance_account",
+   "fieldtype": "Link",
+   "label": "FX / Price Variance",
+   "options": "Account"
+  },
+  {
+   "fieldname": "naming_section",
+   "fieldtype": "Section Break",
+   "label": "Document Naming"
+  },
+  {
+   "default": "1",
+   "description": "Create date-based IDs such as SIV-2612-0601 and COM-LAP-2612-0601 for new documents.",
+   "fieldname": "enable_custom_naming",
+   "fieldtype": "Check",
+   "label": "Enable Custom Document IDs"
+  },
+  {
+   "description": "Optional overrides. Add a row to change the prefix of any DocType or to enable custom IDs for a DocType that is not covered by the defaults.",
+   "fieldname": "naming_rules",
+   "fieldtype": "Table",
+   "label": "Naming Rules",
+   "options": "Ratiq Naming Rule"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Internal Notes"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-13 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ratiq",
+ "name": "Ratiq Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Pricing Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Pricing Approver",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Finance Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Finance Officer"
+  },
+  {
+   "read": 1,
+   "role": "Warehouse Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Delivery Officer",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Management"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

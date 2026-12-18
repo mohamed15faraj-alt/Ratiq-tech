@@ -1,0 +1,153 @@
+/* Specification tags moved from the form sidebar into the Item main section. */
+.ratiq-spec-tags {
+	margin: 8px 0 18px;
+	padding: 12px 14px;
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius-md, 8px);
+	background: var(--fg-color);
+}
+
+.ratiq-spec-tags-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.ratiq-spec-tags-title {
+	margin: 0;
+	font-weight: 600;
+}
+
+.ratiq-spec-tags-hint {
+	margin: 2px 0 8px;
+	line-height: 1.4;
+}
+
+.ratiq-spec-tags-editor .form-tags {
+	margin: 0;
+	padding: 0;
+}
+
+.ratiq-spec-tags-editor .form-tags .form-sidebar-items {
+	min-height: 24px;
+}
+
+.ratiq-spec-tags-editor .form-tags .tags-label,
+.ratiq-spec-tags-editor .form-tags .form-sidebar-items>span>svg {
+	display: none;
+}
+
+.ratiq-spec-tags-suggestions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 10px;
+}
+
+.ratiq-spec-tag-chip {
+	cursor: pointer;
+	border: 1px solid var(--border-color);
+	border-radius: 999px;
+	padding: 2px 9px;
+	font-size: 11px;
+	line-height: 1.5;
+	background: var(--control-bg);
+	color: var(--text-color);
+}
+
+.ratiq-spec-tag-chip:hover {
+	border-color: var(--primary);
+	color: var(--primary);
+}
+
+.ratiq-spec-tag-chip.is-active {
+	background: var(--primary);
+	border-color: var(--primary);
+	color: #fff;
+}
+
+.ratiq-spec-tags.is-disabled .ratiq-spec-tags-editor,
+.ratiq-spec-tags.is-disabled .ratiq-spec-tags-suggestions {
+	display: none;
+}
+
+/* Multiple product pictures attached to the Item. */
+.ratiq-product-gallery {
+	margin: 8px 0 18px;
+	padding: 12px 14px;
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius-md, 8px);
+	background: var(--fg-color);
+}
+
+.ratiq-product-gallery-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.ratiq-product-gallery-title {
+	margin: 0;
+	font-weight: 600;
+}
+
+.ratiq-product-gallery-hint {
+	margin: 2px 0 10px;
+	line-height: 1.4;
+}
+
+.ratiq-product-gallery-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+	gap: 10px;
+}
+
+.ratiq-product-gallery-empty {
+	padding: 6px 0;
+}
+
+.ratiq-product-gallery-card {
+	position: relative;
+	overflow: hidden;
+	border: 2px solid var(--border-color);
+	border-radius: var(--border-radius-md, 8px);
+	background: var(--control-bg);
+}
+
+.ratiq-product-gallery-card.is-main {
+	border-color: var(--primary);
+	box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 20%, transparent);
+}
+
+.ratiq-product-gallery-card img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+.ratiq-product-gallery-actions {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px;
+}
+
+.ratiq-product-gallery-actions .ratiq-gallery-main {
+	flex: 1;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.ratiq-product-gallery-card.is-main .ratiq-gallery-main {
+	background: var(--primary);
+	border-color: var(--primary);
+	color: #fff;
+}
+
+.ratiq-product-gallery.is-disabled .ratiq-gallery-upload {
+	display: none;
+}

@@ -1,0 +1,23 @@
+bench/env/
+bench/apps/frappe/
+bench/apps/erpnext/
+bench/sites/
+backups/
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+**/dist/
+**/build/
+**/coverage/
+**/__pycache__/
+*.pyc
+*.egg-info/
+*.log
+*.swp
+.DS_Store
+*:Zone.Identifier
+.gitignore.bak
+ops/dev-mail/
+# Google OAuth credentials / screenshots (contains a client secret)
+google Auth informations/

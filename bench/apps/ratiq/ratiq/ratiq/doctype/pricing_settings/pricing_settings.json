@@ -1,0 +1,354 @@
+{
+ "actions": [],
+ "allow_import": 0,
+ "creation": "2026-11-13 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "pricing_section",
+  "cash_markup_pct",
+  "transfer_markup_pct",
+  "blend_weight_cash",
+  "target_contribution_margin_pct",
+  "column_break_pricing",
+  "floor_cost_basis",
+  "pricing_help",
+  "rounding_section",
+  "rounding_mode",
+  "rounding_step",
+  "fx_section",
+  "selected_cheque_bank",
+  "max_rate_age_minutes",
+  "fx_refresh_minutes",
+  "anomaly_threshold_pct",
+  "column_break_fx",
+  "min_rate_value",
+  "max_rate_value",
+  "auto_approve_within_threshold",
+  "automation_section",
+  "price_publication_enabled",
+  "publish_on_new_rate",
+  "price_list",
+  "column_break_automation",
+  "enable_fx_api",
+  "fx_api_provider",
+  "fx_api_base_url",
+  "fx_api_key",
+  "fx_api_timeout_seconds",
+  "enable_cheque_api",
+  "secondary_source_url",
+  "status_section",
+  "rule_version",
+  "prices_stale",
+  "last_successful_publish",
+  "column_break_status",
+  "last_fx_error",
+  "cbl_rate_value",
+  "cbl_rate_date",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing Rules"
+  },
+  {
+   "default": "10",
+   "description": "Markup applied to the cash-rate cost base. 10% markup is 9.09% gross margin, not 10% margin.",
+   "fieldname": "cash_markup_pct",
+   "fieldtype": "Percent",
+   "label": "Cash Markup %"
+  },
+  {
+   "default": "20",
+   "description": "Markup applied to the bank-cheque cost base.",
+   "fieldname": "transfer_markup_pct",
+   "fieldtype": "Percent",
+   "label": "Transfer Markup %"
+  },
+  {
+   "default": "0.5",
+   "description": "Weight of the cash leg in the blended price: w*cash + (1-w)*transfer. 0.5 = simple average.",
+   "fieldname": "blend_weight_cash",
+   "fieldtype": "Float",
+   "label": "Blend Weight (Cash)",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "description": "Minimum contribution margin enforced by the price floor. 0 disables the floor (floor = landed + variable opex).",
+   "fieldname": "target_contribution_margin_pct",
+   "fieldtype": "Percent",
+   "label": "Target Contribution Margin %"
+  },
+  {
+   "fieldname": "column_break_pricing",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "replacement_cost_cash",
+   "description": "Landed-cost basis for the price floor. Replacement cost at the cash rate is the current default (brief section 15).",
+   "fieldname": "floor_cost_basis",
+   "fieldtype": "Select",
+   "label": "Floor Cost Basis",
+   "options": "replacement_cost_cash\nweighted_average"
+  },
+  {
+   "fieldname": "pricing_help",
+   "fieldtype": "Small Text",
+   "label": "Read Me",
+   "read_only": 1,
+   "default": "Blended Price = w x Cash Price + (1 - w) x Transfer Price. Selling Price = round(max(Blended, Floor)). Payment method does not change the selling price in this release."
+  },
+  {
+   "fieldname": "rounding_section",
+   "fieldtype": "Section Break",
+   "label": "Rounding"
+  },
+  {
+   "default": "nearest",
+   "fieldname": "rounding_mode",
+   "fieldtype": "Select",
+   "label": "Rounding Mode",
+   "options": "nearest\nup_to_multiple"
+  },
+  {
+   "default": "1",
+   "description": "Example: 1 = nearest 1 LYD, 5 = nearest 5 LYD.",
+   "fieldname": "rounding_step",
+   "fieldtype": "Float",
+   "label": "Rounding Step (LYD)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "fx_section",
+   "fieldtype": "Section Break",
+   "label": "FX & Approval"
+  },
+  {
+   "description": "Which bank's cheque rate drives the transfer leg. When unset, catalogue prices are not published.",
+   "fieldname": "selected_cheque_bank",
+   "fieldtype": "Link",
+   "label": "Selected Cheque Bank",
+   "options": "Bank"
+  },
+  {
+   "default": "60",
+   "description": "Rates older than this are rejected for pricing.",
+   "fieldname": "max_rate_age_minutes",
+   "fieldtype": "Int",
+   "label": "Max Rate Age (minutes)"
+  },
+  {
+   "default": "30",
+   "description": "How often the scheduler is allowed to call the FX provider.",
+   "fieldname": "fx_refresh_minutes",
+   "fieldtype": "Int",
+   "label": "FX Refresh Interval (minutes)"
+  },
+  {
+   "default": "5",
+   "description": "Deviations above this percentage require approval instead of auto-approval.",
+   "fieldname": "anomaly_threshold_pct",
+   "fieldtype": "Percent",
+   "label": "Anomaly Threshold %"
+  },
+  {
+   "fieldname": "column_break_fx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0.1",
+   "fieldname": "min_rate_value",
+   "fieldtype": "Float",
+   "label": "Minimum Plausible Rate",
+   "precision": "6"
+  },
+  {
+   "default": "1000",
+   "fieldname": "max_rate_value",
+   "fieldtype": "Float",
+   "label": "Maximum Plausible Rate",
+   "precision": "6"
+  },
+  {
+   "default": "1",
+   "description": "Automatically approve provider rates that are within the anomaly threshold and configured age.",
+   "fieldname": "auto_approve_within_threshold",
+   "fieldtype": "Check",
+   "label": "Auto-Approve Within Threshold"
+  },
+  {
+   "fieldname": "automation_section",
+   "fieldtype": "Section Break",
+   "label": "Automation & Publishing"
+  },
+  {
+   "default": "1",
+   "fieldname": "price_publication_enabled",
+   "fieldtype": "Check",
+   "label": "Publish Prices to Item Price"
+  },
+  {
+   "default": "1",
+   "fieldname": "publish_on_new_rate",
+   "fieldtype": "Check",
+   "label": "Recalculate Catalogue on New Approved Rate"
+  },
+  {
+   "default": "Standard Selling",
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "label": "Selling Price List",
+   "options": "Price List"
+  },
+  {
+   "fieldname": "column_break_automation",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_fx_api",
+   "fieldtype": "Check",
+   "label": "Enable FX API (Cash Rate)"
+  },
+  {
+   "default": "Manual",
+   "fieldname": "fx_api_provider",
+   "fieldtype": "Select",
+   "label": "FX API Provider",
+   "options": "Manual\nFulus"
+  },
+  {
+   "depends_on": "enable_fx_api",
+   "fieldname": "fx_api_base_url",
+   "fieldtype": "Data",
+   "label": "FX API Base URL"
+  },
+  {
+   "depends_on": "enable_fx_api",
+   "fieldname": "fx_api_key",
+   "fieldtype": "Password",
+   "label": "FX API Key"
+  },
+  {
+   "default": "15",
+   "fieldname": "fx_api_timeout_seconds",
+   "fieldtype": "Int",
+   "label": "FX API Timeout (seconds)"
+  },
+  {
+   "default": "0",
+   "description": "Enable only after the vendor confirms bank-specific cheque rates in writing.",
+   "fieldname": "enable_cheque_api",
+   "fieldtype": "Check",
+   "label": "Enable Cheque-Rate API"
+  },
+  {
+   "fieldname": "secondary_source_url",
+   "fieldtype": "Data",
+   "label": "Secondary Reference Source URL"
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "rule_version",
+   "fieldtype": "Int",
+   "label": "Rule Version",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "prices_stale",
+   "fieldtype": "Check",
+   "label": "Prices Stale",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_successful_publish",
+   "fieldtype": "Datetime",
+   "label": "Last Successful Publish",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_fx_error",
+   "fieldtype": "Small Text",
+   "label": "Last FX Error",
+   "read_only": 1
+  },
+  {
+   "description": "Official Central Bank of Libya reference rate. For accounting reporting only; never used for pricing.",
+   "fieldname": "cbl_rate_value",
+   "fieldtype": "Float",
+   "label": "CBL Reference Rate",
+   "precision": "6"
+  },
+  {
+   "fieldname": "cbl_rate_date",
+   "fieldtype": "Date",
+   "label": "CBL Rate Date"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Internal Notes"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-13 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ratiq",
+ "name": "Pricing Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Pricing Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Pricing Approver",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Finance Manager"
+  },
+  {
+   "read": 1,
+   "role": "Management"
+  },
+  {
+   "read": 1,
+   "role": "Product Manager"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

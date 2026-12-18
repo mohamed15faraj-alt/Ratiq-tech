@@ -1,0 +1,332 @@
+{
+ "actions": [],
+ "allow_import": 0,
+ "allow_rename": 0,
+ "autoname": "naming_series:",
+ "creation": "2026-11-13 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "item",
+  "item_name",
+  "selling_price_list",
+  "column_break_1",
+  "is_current",
+  "is_stale",
+  "cost_section",
+  "usd_cost",
+  "local_cost",
+  "variable_opex",
+  "rule_section",
+  "cash_markup",
+  "transfer_markup",
+  "blend_weight",
+  "rule_version",
+  "column_break_2",
+  "calculated_at",
+  "cash_fx_snapshot",
+  "cheque_fx_snapshot",
+  "cash_rate",
+  "cheque_rate",
+  "computed_section",
+  "cash_price_raw",
+  "transfer_price_raw",
+  "blended_raw",
+  "floor_price",
+  "column_break_3",
+  "final_price_unrounded",
+  "final_price_displayed",
+  "floor_applied",
+  "override_applied",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "PS-.YYYY.-.#####",
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "selling_price_list",
+   "fieldtype": "Link",
+   "label": "Selling Price List",
+   "options": "Price List",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_current",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Is Current",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_stale",
+   "fieldtype": "Check",
+   "label": "Is Stale",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cost_section",
+   "fieldtype": "Section Break",
+   "label": "Cost Inputs"
+  },
+  {
+   "fieldname": "usd_cost",
+   "fieldtype": "Currency",
+   "label": "USD Cost",
+   "options": "USD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "local_cost",
+   "fieldtype": "Currency",
+   "label": "Allocated Local Cost (LYD)",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "variable_opex",
+   "fieldtype": "Currency",
+   "label": "Allocated Variable Opex (LYD)",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rule_section",
+   "fieldtype": "Section Break",
+   "label": "Rule & FX Audit"
+  },
+  {
+   "fieldname": "cash_markup",
+   "fieldtype": "Percent",
+   "label": "Cash Markup %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transfer_markup",
+   "fieldtype": "Percent",
+   "label": "Transfer Markup %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "blend_weight",
+   "fieldtype": "Float",
+   "label": "Blend Weight (Cash)",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rule_version",
+   "fieldtype": "Int",
+   "label": "Rule Version",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calculated_at",
+   "fieldtype": "Datetime",
+   "label": "Calculated At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cash_fx_snapshot",
+   "fieldtype": "Link",
+   "label": "Cash FX Snapshot",
+   "options": "FX Rate Snapshot",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "cheque_fx_snapshot",
+   "fieldtype": "Link",
+   "label": "Cheque FX Snapshot",
+   "options": "FX Rate Snapshot",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "cash_rate",
+   "fieldtype": "Float",
+   "label": "Cash Rate Used",
+   "precision": "6",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_rate",
+   "fieldtype": "Float",
+   "label": "Cheque Rate Used",
+   "precision": "6",
+   "read_only": 1
+  },
+  {
+   "fieldname": "computed_section",
+   "fieldtype": "Section Break",
+   "label": "Computed Prices (LYD)"
+  },
+  {
+   "fieldname": "cash_price_raw",
+   "fieldtype": "Currency",
+   "label": "Cash Price",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transfer_price_raw",
+   "fieldtype": "Currency",
+   "label": "Transfer Price",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "blended_raw",
+   "fieldtype": "Currency",
+   "label": "Blended Price",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "floor_price",
+   "fieldtype": "Currency",
+   "label": "Floor Price",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "final_price_unrounded",
+   "fieldtype": "Currency",
+   "label": "Final Price (Unrounded)",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "final_price_displayed",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Final Price (Displayed)",
+   "options": "LYD",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "floor_applied",
+   "fieldtype": "Check",
+   "label": "Floor Applied",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "override_applied",
+   "fieldtype": "Check",
+   "label": "Override Applied",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Warnings / Notes",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-13 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ratiq",
+ "name": "Price Snapshot",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Pricing Manager",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Pricing Approver",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Product Manager"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Finance Officer"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Finance Manager"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Management"
+  }
+ ],
+ "sort_field": "calculated_at",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "item",
+ "track_changes": 1
+}

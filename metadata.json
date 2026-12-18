@@ -1,0 +1,6 @@
+{
+  "name": "Ratiq (رتق)",
+  "description": "Technical PC hardware storefront with bilingual Arabic/English support, LYD/USD pricing, compatibility filtering, and a hardened ERPNext middleware server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

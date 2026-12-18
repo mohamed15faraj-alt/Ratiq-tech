@@ -1,0 +1,1017 @@
+{
+  "itemGroups": [
+    {
+      "erpGroupName": "Build a PC",
+      "parentGroup": "All Item Groups",
+      "slug": "build-a-pc",
+      "code": "BPC",
+      "nameEn": "Build a PC",
+      "nameAr": "تجميع حاسوب",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Cables & Accessories",
+      "parentGroup": "All Item Groups",
+      "slug": "cables-accessories",
+      "code": "CAB",
+      "nameEn": "Cables & Accessories",
+      "nameAr": "الكابلات والملحقات",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Computers",
+      "parentGroup": "All Item Groups",
+      "slug": "computers",
+      "code": "COM",
+      "nameEn": "Computers",
+      "nameAr": "الحواسيب",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Inks & Cartridges",
+      "parentGroup": "All Item Groups",
+      "slug": "inks-cartridges",
+      "code": "INK",
+      "nameEn": "Inks & Cartridges",
+      "nameAr": "الأحبار والخراطيش",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Monitors",
+      "parentGroup": "All Item Groups",
+      "slug": "monitors",
+      "code": "MON",
+      "nameEn": "Monitors",
+      "nameAr": "الشاشات",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Networking",
+      "parentGroup": "All Item Groups",
+      "slug": "networking",
+      "code": "NET",
+      "nameEn": "Networking",
+      "nameAr": "الشبكات",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Peripherals",
+      "parentGroup": "All Item Groups",
+      "slug": "peripherals",
+      "code": "PER",
+      "nameEn": "Peripherals",
+      "nameAr": "الملحقات",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Printers",
+      "parentGroup": "All Item Groups",
+      "slug": "printers",
+      "code": "PRN",
+      "nameEn": "Printers",
+      "nameAr": "الطابعات",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Scanners",
+      "parentGroup": "All Item Groups",
+      "slug": "scanners",
+      "code": "SCN",
+      "nameEn": "Scanners",
+      "nameAr": "الماسحات الضوئية",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Software & Services",
+      "parentGroup": "All Item Groups",
+      "slug": "software-services",
+      "code": "SFT",
+      "nameEn": "Software & Services",
+      "nameAr": "البرمجيات والخدمات",
+      "isGroup": true
+    },
+    {
+      "erpGroupName": "Storage Devices",
+      "parentGroup": "All Item Groups",
+      "slug": "storage-devices",
+      "code": "STO",
+      "nameEn": "Storage Devices",
+      "nameAr": "Storage Devices",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Cooling",
+      "parentGroup": "Build a PC",
+      "slug": "cooling",
+      "code": "COL",
+      "nameEn": "Cooling",
+      "nameAr": "التبريد",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Fans",
+      "parentGroup": "Build a PC",
+      "slug": "fans",
+      "code": "FAN",
+      "nameEn": "Fans",
+      "nameAr": "المراوح",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "GPU/Graphics Cards",
+      "parentGroup": "Build a PC",
+      "slug": "gpu-graphics-cards",
+      "code": "GPU",
+      "nameEn": "GPU/Graphics Cards",
+      "nameAr": "GPU/Graphics Cards",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Storage Device",
+      "parentGroup": "Build a PC",
+      "slug": "storage-device",
+      "code": "",
+      "nameEn": "Storage Device",
+      "nameAr": "Storage Device",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Memory (RAM)",
+      "parentGroup": "Build a PC",
+      "slug": "ram",
+      "code": "RAM",
+      "nameEn": "Memory (RAM)",
+      "nameAr": "الذاكرة العشوائية",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Motherboards",
+      "parentGroup": "Build a PC",
+      "slug": "motherboard",
+      "code": "MBD",
+      "nameEn": "Motherboards",
+      "nameAr": "اللوحات الأم",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "PC Cases",
+      "parentGroup": "Build a PC",
+      "slug": "case",
+      "code": "CAS",
+      "nameEn": "PC Cases",
+      "nameAr": "صناديق الحاسوب",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Power Supplies",
+      "parentGroup": "Build a PC",
+      "slug": "psu",
+      "code": "PSU",
+      "nameEn": "Power Supplies",
+      "nameAr": "مزودات الطاقة",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "CPU/Processors",
+      "parentGroup": "Build a PC",
+      "slug": "cpu-processors",
+      "code": "CPU",
+      "nameEn": "CPU/Processors",
+      "nameAr": "CPU/Processors",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "All-in-One",
+      "parentGroup": "Computers",
+      "slug": "all-in-one",
+      "code": "AIO",
+      "nameEn": "All-in-One",
+      "nameAr": "الكل في واحد",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Desktops",
+      "parentGroup": "Computers",
+      "slug": "desktops",
+      "code": "DSK",
+      "nameEn": "Desktops",
+      "nameAr": "أجهزة مكتبية",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Laptops",
+      "parentGroup": "Computers",
+      "slug": "laptops",
+      "code": "LAP",
+      "nameEn": "Laptops",
+      "nameAr": "أجهزة لابتوب",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Ink Cartridges",
+      "parentGroup": "Inks & Cartridges",
+      "slug": "ink-cartridges",
+      "code": "IKC",
+      "nameEn": "Ink Cartridges",
+      "nameAr": "خراطيش الحبر",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Ink Refill Kits",
+      "parentGroup": "Inks & Cartridges",
+      "slug": "ink-refill-kits",
+      "code": "IRK",
+      "nameEn": "Ink Refill Kits",
+      "nameAr": "أطقم إعادة تعبئة الحبر",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Toner Cartridges",
+      "parentGroup": "Inks & Cartridges",
+      "slug": "toner-cartridges",
+      "code": "TNC",
+      "nameEn": "Toner Cartridges",
+      "nameAr": "خراطيش التونر",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Home/Office Monitor",
+      "parentGroup": "Monitors",
+      "slug": "home-office-monitor",
+      "code": "",
+      "nameEn": "Home/Office Monitor",
+      "nameAr": "Home/Office Monitor",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Gaming Monitor",
+      "parentGroup": "Monitors",
+      "slug": "gaming-monitor",
+      "code": "",
+      "nameEn": "Gaming Monitor",
+      "nameAr": "Gaming Monitor",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Professional Monitor",
+      "parentGroup": "Monitors",
+      "slug": "professional-monitor",
+      "code": "",
+      "nameEn": "Professional Monitor",
+      "nameAr": "Professional Monitor",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Portable Monitor",
+      "parentGroup": "Monitors",
+      "slug": "portable-monitor",
+      "code": "",
+      "nameEn": "Portable Monitor",
+      "nameAr": "Portable Monitor",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Modems",
+      "parentGroup": "Networking",
+      "slug": "modems",
+      "code": "MOD",
+      "nameEn": "Modems",
+      "nameAr": "المودمات",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Network Adapters",
+      "parentGroup": "Networking",
+      "slug": "network-adapters",
+      "code": "NAD",
+      "nameEn": "Network Adapters",
+      "nameAr": "محولات الشبكة",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Routers",
+      "parentGroup": "Networking",
+      "slug": "routers",
+      "code": "ROU",
+      "nameEn": "Routers",
+      "nameAr": "الراوترات",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Switches",
+      "parentGroup": "Networking",
+      "slug": "switches",
+      "code": "SWI",
+      "nameEn": "Switches",
+      "nameAr": "مبدلات الشبكة (Switches)",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Network Accessory",
+      "parentGroup": "Networking",
+      "slug": "network-accessory",
+      "code": "NAC",
+      "nameEn": "Network Accessory",
+      "nameAr": "ملحقات الشبكة",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Headphones",
+      "parentGroup": "Peripherals",
+      "slug": "headphones",
+      "code": "HPH",
+      "nameEn": "Headphones",
+      "nameAr": "سماعات الرأس",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Keyboard",
+      "parentGroup": "Peripherals",
+      "slug": "keyboards",
+      "code": "KBD",
+      "nameEn": "Keyboard",
+      "nameAr": "لوحات المفاتيح",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Microphones",
+      "parentGroup": "Peripherals",
+      "slug": "microphones",
+      "code": "MIC",
+      "nameEn": "Microphones",
+      "nameAr": "الميكروفونات",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Mouse",
+      "parentGroup": "Peripherals",
+      "slug": "mice",
+      "code": "MOU",
+      "nameEn": "Mouse",
+      "nameAr": "الفأرات",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Paper Shredders",
+      "parentGroup": "Peripherals",
+      "slug": "paper-shredders",
+      "code": "SHR",
+      "nameEn": "Paper Shredders",
+      "nameAr": "آلات إتلاف الورق",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "UPS Systems",
+      "parentGroup": "Peripherals",
+      "slug": "ups",
+      "code": "UPS",
+      "nameEn": "UPS Systems",
+      "nameAr": "أجهزة UPS لحماية الكهرباء",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Webcams",
+      "parentGroup": "Peripherals",
+      "slug": "webcams",
+      "code": "WEB",
+      "nameEn": "Webcams",
+      "nameAr": "كاميرات الويب",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "All-in-One Printers",
+      "parentGroup": "Printers",
+      "slug": "all-in-one-printers",
+      "code": "AIP",
+      "nameEn": "All-in-One Printers",
+      "nameAr": "طابعات متعددة الوظائف",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Inkjet Printers",
+      "parentGroup": "Printers",
+      "slug": "inkjet-printers",
+      "code": "IJP",
+      "nameEn": "Inkjet Printers",
+      "nameAr": "طابعات حبر",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Laser Printers",
+      "parentGroup": "Printers",
+      "slug": "laser-printers",
+      "code": "LPR",
+      "nameEn": "Laser Printers",
+      "nameAr": "طابعات ليزر",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Thermal Printers",
+      "parentGroup": "Printers",
+      "slug": "thermal-printers",
+      "code": "THP",
+      "nameEn": "Thermal Printers",
+      "nameAr": "طابعات حرارية",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Antivirus Software",
+      "parentGroup": "Software & Services",
+      "slug": "antivirus-software",
+      "code": "AVS",
+      "nameEn": "Antivirus Software",
+      "nameAr": "برامج مكافحة الفيروسات",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Operating Systems",
+      "parentGroup": "Software & Services",
+      "slug": "operating-systems",
+      "code": "OPS",
+      "nameEn": "Operating Systems",
+      "nameAr": "أنظمة التشغيل",
+      "isGroup": false
+    },
+    {
+      "erpGroupName": "Productivity Software",
+      "parentGroup": "Software & Services",
+      "slug": "productivity-software",
+      "code": "PRD",
+      "nameEn": "Productivity Software",
+      "nameAr": "برامج الإنتاجية",
+      "isGroup": false
+    }
+  ],
+  "brands": [
+    {
+      "erpBrandName": "HP",
+      "nameAr": "إتش بي (HP)",
+      "tier": "oem",
+      "priority": 1,
+      "segments": [
+        "computing",
+        "monitors",
+        "printers_copiers",
+        "scanners",
+        "consumables",
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Dell",
+      "nameAr": "ديل (Dell)",
+      "tier": "oem",
+      "priority": 2,
+      "segments": [
+        "computing",
+        "monitors",
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Lenovo",
+      "nameAr": "لينوفو (Lenovo)",
+      "tier": "oem",
+      "priority": 3,
+      "segments": [
+        "computing",
+        "monitors",
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "MSI",
+      "nameAr": "إم إس آي (MSI)",
+      "tier": "oem",
+      "priority": 4,
+      "segments": [
+        "computing",
+        "monitors",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Brother",
+      "nameAr": "براذر (Brother)",
+      "tier": "oem",
+      "priority": 5,
+      "segments": [
+        "printers_copiers",
+        "scanners",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Konica Minolta",
+      "nameAr": "كونيكا مينولتا (Konica Minolta)",
+      "tier": "oem",
+      "priority": 6,
+      "segments": [
+        "printers_copiers",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "ADATA",
+      "nameAr": "أداتا (ADATA)",
+      "tier": "oem",
+      "priority": 7,
+      "segments": [
+        "storage_media",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "SanDisk",
+      "nameAr": "سانديسك (SanDisk)",
+      "tier": "oem",
+      "priority": 8,
+      "segments": [
+        "storage_media",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Canon",
+      "nameAr": "كانون (Canon)",
+      "tier": "oem",
+      "priority": 9,
+      "segments": [
+        "printers_copiers",
+        "scanners",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Epson",
+      "nameAr": "إبسون (Epson)",
+      "tier": "oem",
+      "priority": 10,
+      "segments": [
+        "printers_copiers",
+        "scanners",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Samsung",
+      "nameAr": "سامسونج (Samsung)",
+      "tier": "oem",
+      "priority": 11,
+      "segments": [
+        "monitors",
+        "storage_media",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "LG",
+      "nameAr": "إل جي (LG)",
+      "tier": "oem",
+      "priority": 12,
+      "segments": [
+        "monitors"
+      ]
+    },
+    {
+      "erpBrandName": "Acer",
+      "nameAr": "أيسر (Acer)",
+      "tier": "oem",
+      "priority": 13,
+      "segments": [
+        "computing",
+        "monitors"
+      ]
+    },
+    {
+      "erpBrandName": "Apple",
+      "nameAr": "أبل (Apple)",
+      "tier": "oem",
+      "priority": 14,
+      "segments": [
+        "computing",
+        "monitors",
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "APC",
+      "nameAr": "APC (شنايدر إلكتريك)",
+      "tier": "oem",
+      "priority": 15,
+      "segments": [
+        "ups_power"
+      ]
+    },
+    {
+      "erpBrandName": "Xerox",
+      "nameAr": "زيروكس (Xerox)",
+      "tier": "oem",
+      "priority": 16,
+      "segments": [
+        "printers_copiers",
+        "scanners",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Kyocera",
+      "nameAr": "كيوسيرا (Kyocera)",
+      "tier": "oem",
+      "priority": 17,
+      "segments": [
+        "printers_copiers",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Ricoh",
+      "nameAr": "ريكو (Ricoh)",
+      "tier": "oem",
+      "priority": 18,
+      "segments": [
+        "printers_copiers",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Lexmark",
+      "nameAr": "لكسمارك (Lexmark)",
+      "tier": "oem",
+      "priority": 19,
+      "segments": [
+        "printers_copiers",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Zebra",
+      "nameAr": "زيبرا (Zebra)",
+      "tier": "oem",
+      "priority": 20,
+      "segments": [
+        "printers_copiers",
+        "consumables"
+      ]
+    },
+    {
+      "erpBrandName": "Fujitsu",
+      "nameAr": "فوجيتسو (Fujitsu)",
+      "tier": "oem",
+      "priority": 21,
+      "segments": [
+        "scanners"
+      ]
+    },
+    {
+      "erpBrandName": "Intel",
+      "nameAr": "إنتل (Intel)",
+      "tier": "oem",
+      "priority": 22,
+      "segments": [
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "AMD",
+      "nameAr": "AMD",
+      "tier": "oem",
+      "priority": 23,
+      "segments": [
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Kingston",
+      "nameAr": "كينغستون (Kingston)",
+      "tier": "oem",
+      "priority": 24,
+      "segments": [
+        "storage_media",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Western Digital",
+      "nameAr": "ويسترن ديجيتال (WD)",
+      "tier": "oem",
+      "priority": 25,
+      "segments": [
+        "storage_media",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Seagate",
+      "nameAr": "سيجيت (Seagate)",
+      "tier": "oem",
+      "priority": 26,
+      "segments": [
+        "storage_media",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "BenQ",
+      "nameAr": "بينكيو (BenQ)",
+      "tier": "oem",
+      "priority": 27,
+      "segments": [
+        "monitors"
+      ]
+    },
+    {
+      "erpBrandName": "AOC",
+      "nameAr": "AOC",
+      "tier": "oem",
+      "priority": 28,
+      "segments": [
+        "monitors"
+      ]
+    },
+    {
+      "erpBrandName": "ViewSonic",
+      "nameAr": "فيو سونيك (ViewSonic)",
+      "tier": "oem",
+      "priority": 29,
+      "segments": [
+        "monitors"
+      ]
+    },
+    {
+      "erpBrandName": "Microsoft",
+      "nameAr": "مايكروسوفت (Microsoft)",
+      "tier": "oem",
+      "priority": 30,
+      "segments": [
+        "computing",
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Fellowes",
+      "nameAr": "فيلوز (Fellowes)",
+      "tier": "oem",
+      "priority": 31,
+      "segments": [
+        "shredders"
+      ]
+    },
+    {
+      "erpBrandName": "Rexel",
+      "nameAr": "ريكسل (Rexel)",
+      "tier": "oem",
+      "priority": 32,
+      "segments": [
+        "shredders"
+      ]
+    },
+    {
+      "erpBrandName": "HSM",
+      "nameAr": "HSM",
+      "tier": "oem",
+      "priority": 33,
+      "segments": [
+        "shredders"
+      ]
+    },
+    {
+      "erpBrandName": "Dahle",
+      "nameAr": "دال (Dahle)",
+      "tier": "oem",
+      "priority": 34,
+      "segments": [
+        "shredders"
+      ]
+    },
+    {
+      "erpBrandName": "Aurora",
+      "nameAr": "أورورا (Aurora)",
+      "tier": "oem",
+      "priority": 35,
+      "segments": [
+        "shredders"
+      ]
+    },
+    {
+      "erpBrandName": "Eaton",
+      "nameAr": "إيتون (Eaton)",
+      "tier": "oem",
+      "priority": 36,
+      "segments": [
+        "ups_power"
+      ]
+    },
+    {
+      "erpBrandName": "CyberPower",
+      "nameAr": "سايبر باور (CyberPower)",
+      "tier": "oem",
+      "priority": 37,
+      "segments": [
+        "ups_power"
+      ]
+    },
+    {
+      "erpBrandName": "Vertiv",
+      "nameAr": "فيرتيف (Vertiv)",
+      "tier": "oem",
+      "priority": 38,
+      "segments": [
+        "ups_power"
+      ]
+    },
+    {
+      "erpBrandName": "Tripp Lite",
+      "nameAr": "تريب لايت (Tripp Lite)",
+      "tier": "oem",
+      "priority": 39,
+      "segments": [
+        "ups_power"
+      ]
+    },
+    {
+      "erpBrandName": "FSP",
+      "nameAr": "FSP",
+      "tier": "oem",
+      "priority": 40,
+      "segments": [
+        "ups_power",
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Logitech",
+      "nameAr": "لوجيتك (Logitech)",
+      "tier": "oem",
+      "priority": 41,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "TP-Link",
+      "nameAr": "تي بي لينك (TP-Link)",
+      "tier": "oem",
+      "priority": 42,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Ubiquiti",
+      "nameAr": "يوبيكويتي (Ubiquiti)",
+      "tier": "oem",
+      "priority": 43,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Cisco",
+      "nameAr": "سيسكو (Cisco)",
+      "tier": "oem",
+      "priority": 44,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Jabra",
+      "nameAr": "جابرا (Jabra)",
+      "tier": "oem",
+      "priority": 45,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Poly",
+      "nameAr": "بولي (Poly)",
+      "tier": "oem",
+      "priority": 46,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Anker",
+      "nameAr": "أنكر (Anker)",
+      "tier": "oem",
+      "priority": 47,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "UGREEN",
+      "nameAr": "يوجرين (UGREEN)",
+      "tier": "oem",
+      "priority": 48,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "ASUS",
+      "nameAr": "أسوس (ASUS)",
+      "tier": "peripheral",
+      "priority": 81,
+      "segments": [
+        "components",
+        "computing",
+        "monitors"
+      ]
+    },
+    {
+      "erpBrandName": "Corsair",
+      "nameAr": "كورسير (Corsair)",
+      "tier": "peripheral",
+      "priority": 82,
+      "segments": [
+        "components",
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "be quiet!",
+      "nameAr": "be quiet!",
+      "tier": "peripheral",
+      "priority": 83,
+      "segments": [
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Fractal Design",
+      "nameAr": "Fractal Design",
+      "tier": "peripheral",
+      "priority": 84,
+      "segments": [
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Noctua",
+      "nameAr": "نوكتوا (Noctua)",
+      "tier": "peripheral",
+      "priority": 85,
+      "segments": [
+        "components"
+      ]
+    },
+    {
+      "erpBrandName": "Razer",
+      "nameAr": "ريزر (Razer)",
+      "tier": "peripheral",
+      "priority": 86,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "HyperX",
+      "nameAr": "هايبر إكس (HyperX)",
+      "tier": "peripheral",
+      "priority": 87,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Keychron",
+      "nameAr": "كيكرون (Keychron)",
+      "tier": "peripheral",
+      "priority": 88,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Shure",
+      "nameAr": "شور (Shure)",
+      "tier": "peripheral",
+      "priority": 89,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Rode",
+      "nameAr": "رود (Rode)",
+      "tier": "peripheral",
+      "priority": 90,
+      "segments": [
+        "peripherals_audio"
+      ]
+    },
+    {
+      "erpBrandName": "Audio-Technica",
+      "nameAr": "أوديو تكنيكا",
+      "tier": "peripheral",
+      "priority": 91,
+      "segments": [
+        "peripherals_audio"
+      ]
+    }
+  ]
+}
